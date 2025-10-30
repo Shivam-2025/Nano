@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+PyPDF2
+tiktoken
+docx
+python-docx
+aiohttp
+langchain
+langchain-community
+sentence-transformers
+google-generativeai
+google-auth
+pydantic
+pytesseract
+pdf2image
+pillow
